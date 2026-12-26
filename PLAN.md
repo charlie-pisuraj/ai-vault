@@ -154,7 +154,7 @@ If the command is not on the allowlist, the prompt says so and offers "allow onc
 
 Note for this example: the same `wrangler secret put` command uploads to a different Worker or account depending on the cwd and its config. The approval prompt must therefore show the cwd, and allowlist entries can pin it.
 
-Project convention: use `wrangler` when the project has a Wrangler config file, otherwise the `cf` CLI. The flow is identical; only the argv changes (exact `cf` syntax to be confirmed when building).
+The same flow works with any other CLI that reads a secret from stdin or the environment; only the argv changes.
 
 ### 6.2 Owner views a secret
 
